@@ -54,8 +54,8 @@ A clean university schedule app built with React Native and Expo. Displays daily
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/student-schedule-app.git
-   cd student-schedule-app
+   git clone https://github.com/MaysamMB/Student-Schedule-App.git
+   cd Student-Schedule-App
    ```
 
 2. **Install dependencies**
@@ -129,12 +129,7 @@ Implemented locally in `HomeScreen` using a `dark` boolean state. All colors are
 
 ## Author
 
-**Maysam Bradiya**  
-Junior Frontend & Mobile Developer  
+**Maysam Baradiya**  
+Flutter & Frontend Developer  
 [GitHub](https://github.com/MaysamMB) · [LinkedIn](https://www.linkedin.com/in/maysam-baradiya-589757347/)
 
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
